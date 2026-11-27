@@ -12,7 +12,7 @@ public class program {
         System.out.println("phy: "+marks[0]);
         System.out.println("chem: "+marks[1]);
         System.out.println("maths: "+marks[2]);
-        
+        System.out.println("length of array="+marks.length);
     }
     
 }
