@@ -1,4 +1,4 @@
-package Datatypes;
+package DATATYPE;
 
 public class errror {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package Statement;
+package STATEMENT;
 
 public class ternary {
     public static void main(String[] args) {

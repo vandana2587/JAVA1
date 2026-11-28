@@ -1,4 +1,4 @@
-package Statement;
+package STATEMENT;
 import java.util.*;
 
 public class voting {

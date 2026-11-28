@@ -1,4 +1,4 @@
-package Datatypes;
+package DATATYPE;
 import java.util.*;
 
 public class pricing {

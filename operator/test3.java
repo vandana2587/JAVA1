@@ -1,4 +1,4 @@
-package operator;
+package OPERATOR;
 
 import java.util.*;
 public class test3 {

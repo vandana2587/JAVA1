@@ -1,4 +1,4 @@
-package Input;
+package INPUT;
 import java.util.*;
 
 /**

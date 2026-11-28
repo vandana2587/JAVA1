@@ -1,4 +1,4 @@
-package Homework;
+package HOMEWORK;
 
 public class output {
     public static void main(String[] args) {

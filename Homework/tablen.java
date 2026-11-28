@@ -1,4 +1,4 @@
-package Homework;
+package HOMEWORK;
 import java.util.*;
 public class tablen {
     public static void main(String[] args) {

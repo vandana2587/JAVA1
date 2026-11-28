@@ -1,4 +1,4 @@
-package loop;
+package LOOP;
 import java.util.*;
 public class primetest2 {
     public static void main(String[] args) {

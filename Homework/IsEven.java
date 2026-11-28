@@ -1,5 +1,5 @@
 
-package Homework;
+package HOMEWORK;
 import java.util.*;
 
 public class IsEven {

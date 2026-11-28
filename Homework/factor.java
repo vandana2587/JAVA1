@@ -1,3 +1,4 @@
+package HOMEWORK;
 import java.util.Scanner;
 public class factor {
 public static void main(String[] args) {

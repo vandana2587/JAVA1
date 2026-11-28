@@ -1,4 +1,4 @@
-package Variables;
+package VARIABLES;
 
 public class student {
     public static void main(String[] args) {

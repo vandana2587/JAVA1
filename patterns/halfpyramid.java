@@ -1,4 +1,4 @@
-package patterns;
+package PATTERNS;
 
 public class halfpyramid {
     public static void main(String[] args) {

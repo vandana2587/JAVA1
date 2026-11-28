@@ -1,4 +1,4 @@
-package loop;
+package LOOP;
 
 public class patternloop {
     public static void main(String[] args) {

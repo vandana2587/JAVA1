@@ -1,4 +1,4 @@
-package loop;
+package LOOP;
 
 public class continueloop {
     public static void main(String[] args) {

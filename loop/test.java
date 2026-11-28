@@ -1,4 +1,4 @@
-package loop;
+package LOOP;
 
 import java.util.*;
 

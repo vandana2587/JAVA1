@@ -1,4 +1,4 @@
-package loop;
+package LOOP;
 
 public class breakloop {
     public static void main(String[] args) {

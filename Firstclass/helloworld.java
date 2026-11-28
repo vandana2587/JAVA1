@@ -1,4 +1,4 @@
-package Firstclass;
+package FIRSTCLASS;
 
 public class helloworld {
     public static void main(String[] args) {

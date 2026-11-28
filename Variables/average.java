@@ -1,4 +1,4 @@
-package Variables;
+package VARIABLES;
 
 public class average {
     public static void main(String[] args) {

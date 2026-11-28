@@ -1,4 +1,4 @@
-package Variables;
+package VARIABLES;
 
 public class swapping {
     public static void main(String[] args) {
